@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Pariwisata Candi Borobudur</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>Candi Borobudur</h1>
+    <p>Warisan Budaya Dunia UNESCO</p>
+</header>
+
+<!-- AUDIO (autoplay, loop, tersembunyi) -->
+<audio id="musik" src="musikborobudur.mp3" loop style="display:none;"></audio>
+
+<!-- NAVBAR -->
+<nav>
+    <a href="#profil">Profil</a>
+    <a href="#galeri">Galeri</a>
+    <a href="#lokasi">Lokasi</a>
+</nav>
+
+<!-- PROFIL -->
+<section id="profil">
+    <h2>Profil Wisata</h2>
+    <p>
+        Candi Borobudur merupakan candi Buddha terbesar di dunia yang terletak
+        di Kabupaten Magelang, Jawa Tengah. Candi ini dibangun pada abad ke-9
+        dan menjadi salah satu destinasi wisata budaya paling terkenal di Indonesia.
+    </p>
+</section>
+
+<!-- GALERI -->
+<section id="galeri">
+    <h2>Galeri Candi Borobudur</h2>
+    <div class="galeri">
+        <img src="candi.jpg" alt="Candi Borobudur">
+        <img src="stupa.jpg" alt="Stupa Borobudur">
+        <img src="sunrise.jpg" alt="Borobudur Sunrise">
+        <img src="sunset.jpg" alt="Borobudur Sunset">
+    </div>
+</section>
+
+<!-- LOKASI -->
+<section id="lokasi">
+    <h2>Lokasi</h2>
+    <p>Jl. Badrawati, Borobudur, Magelang, Jawa Tengah, Indonesia</p>
+    <div class="maps">
+        <iframe 
+            src="https://www.google.com/maps?q=candi%20borobudur&output=embed"
+            width="100%" 
+            height="300" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy">
+        </iframe>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 | Arya Bagoes Hartono – 2457570001 – Manajemen Informatika</p>
+</footer>
+
+<!-- SCRIPT AUTOPLAY AUDIO -->
+<script>
+    window.addEventListener('load', function() {
+        const musik = document.getElementById('musik');
+        musik.play().catch(function(e){
+            console.log("Autoplay diblokir: " + e);
+        });
+    });
+</script>
+
+</body>
+</html>
